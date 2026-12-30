@@ -1,10 +1,10 @@
 Hi there, I'm Cordell Phillip 👋
 
-I'm a front-end web developer who builds mobile-first, responsive websites. I turn design ideas into clean, readable code, and I work mostly on Shopify stores.
+I'm a product designer and front-end developer who designs in Figma and builds mobile-first, responsive websites. I turn design ideas into clean, readable code, and I work mostly on Shopify stores.
 
 🚀 About me
 
-	•	💻 Focus: mobile-first responsive design, front-end development and Shopify themes
+	•	💻 Focus: product design in Figma, mobile-first responsive design, front-end development and Shopify themes
 	•	🛠️ Current projects: web-snippets, a set of copy-and-paste HTML, CSS and JavaScript pieces, and custom Shopify work
 	•	⚡ Goal: fast, accessible sites that are easy for a team to run after launch
 
