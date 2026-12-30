@@ -32,6 +32,10 @@ I'm a front-end web developer who builds mobile-first, responsive websites. I tu
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/graphql/graphql-plain.svg" width="48" height="48" alt="GraphQL" />
       <br />GraphQL
     </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/figma/figma-original.svg" width="48" height="48" alt="Figma" />
+      <br />Figma
+    </td>
   </tr>
 </table>
 
